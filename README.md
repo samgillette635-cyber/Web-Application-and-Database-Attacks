@@ -1,1 +1,2 @@
 # Web-Application-and-Database-Attacks
+I performed hands-on vulnerability analysis using the DVWA to understand and exploit common web vulnerabilities.  I saw how insecure handling of user input can lead to critical vulnerabilities such as cross-site scripting (XSS) and SQL Injection.  I analyzed how client-side JavaScript and server-side processes interact, and how improper input validation allows attackers to execute malicious scripts, access confidential information, or run unauthorized commands.  
